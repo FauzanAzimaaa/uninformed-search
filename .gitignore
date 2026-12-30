@@ -1,0 +1,6 @@
+# .gitignore
+# Created by Fauzan Azima on 30/12/2026
+
+__pycache__/
+.DS_Store
+.vscode/
